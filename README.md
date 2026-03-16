@@ -1,4 +1,4 @@
-# ToDoL — Command Line Todo List
+# ToDoL - Command Line Todo List ( Listinha de Afazeres )
 
 A command-line todo list application built with pure Java, developed as a first Java project to practice object-oriented programming fundamentals.
 
@@ -56,7 +56,6 @@ java -cp out Main
 ## Next Steps
 
 - [ ] File persistence to save tasks between sessions
-- [ ] Filter pending tasks
 
 ## Tech Stack
 
